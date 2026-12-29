@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Med Portal · медицинский портал</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="supabase.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="brand"><span class="mark">✚</span> Med Portal</div><div id="session"></div></header>
+  <div class="layout">
+    <nav id="nav" aria-label="Разделы"></nav>
+    <main id="main" aria-live="polite"></main>
+  </div>
+  <div id="notice" role="status" aria-live="polite"></div>
+  <dialog id="dialog"><div id="dialogContent"></div></dialog>
+</body>
+</html>
